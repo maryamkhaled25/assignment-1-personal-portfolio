@@ -1,0 +1,234 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f1f4f8;
+    color: #333;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.container {
+    width: 75%;
+    margin: 30px auto;
+}
+
+.card{ /*shared between sections*/
+    background-color: white;
+    margin-bottom: 30px;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    /* overflow: hidden; */
+}
+.card h2{
+    color: #0f3d6e;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #e3eef9;
+}
+
+.clear-fix{
+    clear: both;
+}
+
+/* ---------------- Hero Section ------------ */
+
+.hero-section{
+    text-align: center;
+    color: white;
+    background-color: #1b4a7c;
+    border-radius: 20px;
+    padding: 50px 20px;
+    margin-bottom: 30px;
+}
+
+.hero-section h1{
+    font-size: 40px;
+}
+
+.hero-section p{
+    color: #a9d4ff;
+    margin: 15px 0px 30px;
+}
+
+.hero-section .nav-links{
+    list-style: none;
+}
+
+.hero-section .nav-links li{
+    display: inline-block;
+    margin: 0px 5px;
+}
+
+
+.hero-section .nav-links li a{
+    padding: 10px 18px;
+    display: inline-block;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    font-size: 13px;
+}
+
+.hero-section .nav-links li a:hover{
+    background-color: rgba(255, 255, 255, 0.25)
+}
+
+
+
+/* ---------------- About Section ------------ */
+
+.about .portfolio-img{
+    height: 180px;
+    width: 180px;
+    border-radius: 50%;
+    float: left;
+    border: 6px solid #eef4fb;
+    margin: 0 35px 0 10px;
+}
+
+.about .about-text{
+    overflow: hidden;
+    padding-top: 15px;
+}
+
+.about .about-text .p1{
+    color: #555;
+    font-size: 16px;
+}
+.about .about-text .p1 strong{
+    color: #0d63ad;
+}
+
+.about .about-text .p2{
+    margin: 15px 0px;
+    font-size: 14px;
+
+}
+
+.about .about-btn{
+    background-color: #0d63ad;
+    display: inline-block;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+}
+
+.about .about-btn:hover {
+    background-color: #0a4f8a;
+}
+
+
+
+/* ---------------- Skills Section ------------ */
+.skills .skills-list{
+    list-style: none;
+    margin-top: 25px;
+}
+
+.skills ul .skill{
+    display: inline-block;
+    vertical-align: top;
+    width: 22%;
+    margin: 0 1%;
+    padding: 25px;
+    background-color: #f7faff;
+    border: 1px solid #e3eef9;
+    border-radius: 15px;
+}
+
+.skills ul .skill h3{
+    color: #0d63ad;
+    margin-bottom: 15px;
+}
+
+.skills ul .skill p{
+    font-size: 14px;
+}
+
+
+/* ---------------- Experience Section ------------ */
+.experience .job{
+    background-color: #f8fafc;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    border: 1px solid #e3eef9;
+    border-left: 5px solid #0d63ad;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.experience .job img{
+    width: 90px;
+    height: 90px;
+    float: left;
+    padding: 10px;
+    background-color: white;
+    border: 1px solid #e3eef9;
+    border-radius: 12px;
+    margin-right: 25px;
+}
+
+
+.experience .job .description{
+    padding-top: 5px ;
+}
+
+.experience .job .description h4{
+    margin: 15px 0;
+    color: #0d63ad;
+}
+
+.experience .job .description p{
+    margin-bottom: 15px;
+    
+}
+
+
+
+/* ---------------- Contact Section ------------ */
+
+.contact{
+    background-color: #1b4a7c;
+    color: white;
+}
+
+.contact h2{
+    color: white;
+}
+
+.contact .contact-link{
+    display: inline-block;
+    color: white;
+    padding: 10px 18px;
+    margin: 20px 5px 0;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.contact .contact-link:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+
+.footer {
+    background-color: #041836;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    border-radius: 20px;
+}
+
+.footer span {
+    color: #5fb4ff;
+    font-weight: bold;
+}
